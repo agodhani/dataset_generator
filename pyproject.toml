@@ -1,0 +1,15 @@
+[project]
+name = "dataset-generator"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "typer",
+    "httpx",
+    "rich",
+    "sentence-transformers",
+    "faiss-cpu",
+    "numpy",
+]
+
+[tool.uv]
+package = false

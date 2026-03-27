@@ -1,0 +1,10 @@
+[
+  {
+    "instruction": "How do I reverse a string in Python?",
+    "response": "Use slicing: reversed_str = my_string[::-1]. For example, 'hello'[::-1] gives 'olleh'. This creates a new string and leaves the original unchanged."
+  },
+  {
+    "instruction": "Write a Python function that checks if a number is prime.",
+    "response": "def is_prime(n):\n    if n < 2: return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0: return False\n    return True\nThis runs in O(sqrt(n)) time by only checking divisors up to the square root."
+  }
+]

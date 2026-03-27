@@ -1,0 +1,19 @@
+[
+  {
+    "name": "get_weather",
+    "description": "Retrieve current weather conditions for a given city.",
+    "parameters": {
+      "city": "str",
+      "unit": "str"
+    }
+  },
+  {
+    "name": "convert_units",
+    "description": "Convert a numeric value between two units of measurement.",
+    "parameters": {
+      "value": "float",
+      "from_unit": "str",
+      "to_unit": "str"
+    }
+  }
+]
